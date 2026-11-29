@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-11-28",
- "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 29 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
+ "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 30 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
  "base": {
   "files": [
    {
@@ -21,13 +21,13 @@
    },
    {
     "path": "proof-slice-geo-c.json",
-    "bytes": 5265863,
-    "md5": "626d4804614b72718438033c0c0dbda1"
+    "bytes": 5377276,
+    "md5": "06429aa0b93f7bcd337fac7360fc3b09"
    },
    {
     "path": "proof-slice-geo-c2.json",
-    "bytes": 2734114,
-    "md5": "9c56155c14489e312c0a0fb25ad8085d"
+    "bytes": 2806170,
+    "md5": "b57fb289ddcdf53e56c1a4e6b0398d05"
    }
   ]
  },
@@ -206,6 +206,51 @@
      "path": "sd/sd-roads-3.json",
      "bytes": 58467,
      "md5": "4f6209706c884532de333164ddc7d4ef",
+     "collections": {
+      "roadsW3": 1
+     }
+    }
+   ]
+  },
+  {
+   "code": "ne",
+   "name": "Nebraska",
+   "bbox": [
+    -104.85,
+    39.88,
+    -95.19,
+    43.12
+   ],
+   "files": [
+    {
+     "path": "ne/ne-water.json",
+     "bytes": 308505,
+     "md5": "393fdd23eac80e1439f6169487223c85",
+     "collections": {
+      "water": 13,
+      "rivers": 619
+     }
+    },
+    {
+     "path": "ne/ne-roads-1.json",
+     "bytes": 181245,
+     "md5": "91211acba3b4f3ec97672cc59c87d270",
+     "collections": {
+      "roadsW1": 2
+     }
+    },
+    {
+     "path": "ne/ne-roads-2.json",
+     "bytes": 160329,
+     "md5": "770f4aaef009426856b75cef297aaac6",
+     "collections": {
+      "roadsW2": 1
+     }
+    },
+    {
+     "path": "ne/ne-roads-3.json",
+     "bytes": 129483,
+     "md5": "6c6770f6e0547a7add84db56d66e7c4e",
      "collections": {
       "roadsW3": 1
      }
