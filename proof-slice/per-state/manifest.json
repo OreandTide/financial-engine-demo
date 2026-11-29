@@ -21,13 +21,13 @@
    },
    {
     "path": "proof-slice-geo-c.json",
-    "bytes": 5537539,
-    "md5": "028cfc1768f66c79b156688adeced9ac"
+    "bytes": 5646928,
+    "md5": "9cecd8ab3b27321ed5e491ab78d3ada1"
    },
    {
     "path": "proof-slice-geo-c2.json",
-    "bytes": 2930223,
-    "md5": "1488d161d87c3456a98f21aaadd0a2a4"
+    "bytes": 3017177,
+    "md5": "0fe5d6bafb2810cc44b63f802581c323"
    }
   ]
  },
@@ -298,6 +298,51 @@
      "md5": "15f2b696e19ddaad50e658bbf43be8c5",
      "collections": {
       "roadsW3": 3
+     }
+    }
+   ]
+  },
+  {
+   "code": "ks",
+   "name": "Kansas",
+   "bbox": [
+    -102.17,
+    36.87,
+    -94.47,
+    40.12
+   ],
+   "files": [
+    {
+     "path": "ks/ks-water.json",
+     "bytes": 287769,
+     "md5": "0a099c674578e7533674483069bd8a4d",
+     "collections": {
+      "water": 25,
+      "rivers": 409
+     }
+    },
+    {
+     "path": "ks/ks-roads-1.json",
+     "bytes": 276173,
+     "md5": "eba1a1959bdefca93fc8cc5b4c69eeb6",
+     "collections": {
+      "roadsW1": 2
+     }
+    },
+    {
+     "path": "ks/ks-roads-2.json",
+     "bytes": 145604,
+     "md5": "b3fc93e894ea1eca49cb142141f97a51",
+     "collections": {
+      "roadsW2": 1
+     }
+    },
+    {
+     "path": "ks/ks-roads-3.json",
+     "bytes": 139946,
+     "md5": "c1ee0e6fe1156ab633b851c965d2b8ca",
+     "collections": {
+      "roadsW3": 1
      }
     }
    ]
