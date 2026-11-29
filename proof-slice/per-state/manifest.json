@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 30 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
  "base": {
   "files": [
@@ -21,13 +21,13 @@
    },
    {
     "path": "proof-slice-geo-c.json",
-    "bytes": 5377276,
-    "md5": "06429aa0b93f7bcd337fac7360fc3b09"
+    "bytes": 5537539,
+    "md5": "028cfc1768f66c79b156688adeced9ac"
    },
    {
     "path": "proof-slice-geo-c2.json",
-    "bytes": 2806170,
-    "md5": "b57fb289ddcdf53e56c1a4e6b0398d05"
+    "bytes": 2930223,
+    "md5": "1488d161d87c3456a98f21aaadd0a2a4"
    }
   ]
  },
@@ -253,6 +253,51 @@
      "md5": "6c6770f6e0547a7add84db56d66e7c4e",
      "collections": {
       "roadsW3": 1
+     }
+    }
+   ]
+  },
+  {
+   "code": "mo",
+   "name": "Missouri",
+   "bbox": [
+    -95.9,
+    35.87,
+    -88.75,
+    40.74
+   ],
+   "files": [
+    {
+     "path": "mo/mo-water.json",
+     "bytes": 853235,
+     "md5": "abe3e48df86cb5a3b388d9d0333f8c6c",
+     "collections": {
+      "water": 89,
+      "rivers": 619
+     }
+    },
+    {
+     "path": "mo/mo-roads-1.json",
+     "bytes": 427851,
+     "md5": "e827b67a18785c449cb95b1cc22ee235",
+     "collections": {
+      "roadsW1": 2
+     }
+    },
+    {
+     "path": "mo/mo-roads-2.json",
+     "bytes": 436749,
+     "md5": "952dccc336419562fb2ad006b6888f57",
+     "collections": {
+      "roadsW2": 3
+     }
+    },
+    {
+     "path": "mo/mo-roads-3.json",
+     "bytes": 282718,
+     "md5": "15f2b696e19ddaad50e658bbf43be8c5",
+     "collections": {
+      "roadsW3": 3
      }
     }
    ]
