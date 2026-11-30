@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-11-29",
- "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 30 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
+ "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 34 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
  "base": {
   "files": [
    {
@@ -21,13 +21,13 @@
    },
    {
     "path": "proof-slice-geo-c.json",
-    "bytes": 5646928,
-    "md5": "9cecd8ab3b27321ed5e491ab78d3ada1"
+    "bytes": 5803402,
+    "md5": "d828926a5df4d00114c4b1ceed997633"
    },
    {
     "path": "proof-slice-geo-c2.json",
-    "bytes": 3017177,
-    "md5": "0fe5d6bafb2810cc44b63f802581c323"
+    "bytes": 3089433,
+    "md5": "9b94b3bb3b0bd64506d2165672615b77"
    }
   ]
  },
@@ -341,6 +341,51 @@
      "path": "ks/ks-roads-3.json",
      "bytes": 139946,
      "md5": "c1ee0e6fe1156ab633b851c965d2b8ca",
+     "collections": {
+      "roadsW3": 1
+     }
+    }
+   ]
+  },
+  {
+   "code": "ok",
+   "name": "Oklahoma",
+   "bbox": [
+    -103.12,
+    33.5,
+    -94.31,
+    37.12
+   ],
+   "files": [
+    {
+     "path": "ok/ok-water.json",
+     "bytes": 435227,
+     "md5": "7b4b046cc774d3147c1b12f174936b34",
+     "collections": {
+      "water": 45,
+      "rivers": 782
+     }
+    },
+    {
+     "path": "ok/ok-roads-1.json",
+     "bytes": 454015,
+     "md5": "a0978706bea39b2bf9ce90313b86d7e6",
+     "collections": {
+      "roadsW1": 2
+     }
+    },
+    {
+     "path": "ok/ok-roads-2.json",
+     "bytes": 357107,
+     "md5": "98262a322e3098437c596e4fd724e0b7",
+     "collections": {
+      "roadsW2": 1
+     }
+    },
+    {
+     "path": "ok/ok-roads-3.json",
+     "bytes": 130607,
+     "md5": "4455f5bb3810b282b3b1528339aff9a9",
      "collections": {
       "roadsW3": 1
      }
