@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 34 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
  "base": {
   "files": [
@@ -11,23 +11,23 @@
    },
    {
     "path": "proof-slice-geo-a3-1.json",
-    "bytes": 2671371,
-    "md5": "065de7173fb289291456593d9c29f3d6"
+    "bytes": 2712465,
+    "md5": "d5ff6f3037722147b4680f9817adf804"
    },
    {
     "path": "proof-slice-geo-a3-2.json",
-    "bytes": 2671410,
-    "md5": "0786cbb3e6f1f2ed1ee154aca9e722b3"
+    "bytes": 2712165,
+    "md5": "933e96be0e48365d2b20b5b101c5ecf9"
    },
    {
     "path": "proof-slice-geo-c.json",
-    "bytes": 5803402,
-    "md5": "d828926a5df4d00114c4b1ceed997633"
+    "bytes": 6273712,
+    "md5": "2996e2c36a02837422861e58db768dc8"
    },
    {
     "path": "proof-slice-geo-c2.json",
-    "bytes": 3089433,
-    "md5": "9b94b3bb3b0bd64506d2165672615b77"
+    "bytes": 3320684,
+    "md5": "ef298a194ef4a94c9f2f0f4318eb16ff"
    }
   ]
  },
@@ -388,6 +388,51 @@
      "md5": "4455f5bb3810b282b3b1528339aff9a9",
      "collections": {
       "roadsW3": 1
+     }
+    }
+   ]
+  },
+  {
+   "code": "tx",
+   "name": "Texas",
+   "bbox": [
+    -106.75,
+    25.72,
+    -93.39,
+    36.62
+   ],
+   "files": [
+    {
+     "path": "tx/tx-water.json",
+     "bytes": 1676962,
+     "md5": "6052322e690f134154890698f1db7163",
+     "collections": {
+      "water": 154,
+      "rivers": 2465
+     }
+    },
+    {
+     "path": "tx/tx-roads-1.json",
+     "bytes": 1726453,
+     "md5": "3349ff588869dd42ac960367c1641bee",
+     "collections": {
+      "roadsW1": 2
+     }
+    },
+    {
+     "path": "tx/tx-roads-2.json",
+     "bytes": 1398584,
+     "md5": "b45984941789e3961f845d01ba4dfa60",
+     "collections": {
+      "roadsW2": 1
+     }
+    },
+    {
+     "path": "tx/tx-roads-3.json",
+     "bytes": 994749,
+     "md5": "29d2404c67aa131e827134b6e6513401",
+     "collections": {
+      "roadsW3": 2
      }
     }
    ]
