@@ -21,13 +21,13 @@
    },
    {
     "path": "proof-slice-geo-c.json",
-    "bytes": 6273712,
-    "md5": "2996e2c36a02837422861e58db768dc8"
+    "bytes": 6399379,
+    "md5": "327dcdcaa06da495e956caa2bd2491fc"
    },
    {
     "path": "proof-slice-geo-c2.json",
-    "bytes": 3320684,
-    "md5": "ef298a194ef4a94c9f2f0f4318eb16ff"
+    "bytes": 3381590,
+    "md5": "d2e72f68d700b4dea8b3471b81beae87"
    }
   ]
  },
@@ -433,6 +433,51 @@
      "md5": "29d2404c67aa131e827134b6e6513401",
      "collections": {
       "roadsW3": 2
+     }
+    }
+   ]
+  },
+  {
+   "code": "ar",
+   "name": "Arkansas",
+   "bbox": [
+    -94.74,
+    32.88,
+    -90.02,
+    36.62
+   ],
+   "files": [
+    {
+     "path": "ar/ar-water.json",
+     "bytes": 460278,
+     "md5": "20b2d9d5e76adfcc8baf509eb265bfe6",
+     "collections": {
+      "water": 59,
+      "rivers": 386
+     }
+    },
+    {
+     "path": "ar/ar-roads-1.json",
+     "bytes": 214535,
+     "md5": "00e7aa42909893de38f8626f91209283",
+     "collections": {
+      "roadsW1": 2
+     }
+    },
+    {
+     "path": "ar/ar-roads-2.json",
+     "bytes": 143748,
+     "md5": "8ed6972b171241d31a20a9fc5d50a553",
+     "collections": {
+      "roadsW2": 2
+     }
+    },
+    {
+     "path": "ar/ar-roads-3.json",
+     "bytes": 163780,
+     "md5": "1b3c6bc66e8388223165dafeedc21912",
+     "collections": {
+      "roadsW3": 3
      }
     }
    ]
