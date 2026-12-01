@@ -6,28 +6,28 @@
   "files": [
    {
     "path": "proof-slice-geo-a.json",
-    "bytes": 4405734,
-    "md5": "b192be5ad03561a8ffc697feaa23af6f"
+    "bytes": 4532383,
+    "md5": "b449eeaf2ba46a9b38f26e15ada88539"
    },
    {
     "path": "proof-slice-geo-a3-1.json",
-    "bytes": 2712465,
-    "md5": "d5ff6f3037722147b4680f9817adf804"
+    "bytes": 2959402,
+    "md5": "b27b8e37534de18fb8b60d3595f1da5b"
    },
    {
     "path": "proof-slice-geo-a3-2.json",
-    "bytes": 2712165,
-    "md5": "933e96be0e48365d2b20b5b101c5ecf9"
+    "bytes": 2959468,
+    "md5": "a59cbae925a2f6db6849ac2d9ed29eb4"
    },
    {
     "path": "proof-slice-geo-c.json",
-    "bytes": 6399379,
-    "md5": "327dcdcaa06da495e956caa2bd2491fc"
+    "bytes": 6535079,
+    "md5": "e8350073fe001f7a80af166928374984"
    },
    {
     "path": "proof-slice-geo-c2.json",
-    "bytes": 3381590,
-    "md5": "d2e72f68d700b4dea8b3471b81beae87"
+    "bytes": 3439332,
+    "md5": "7da60cc00c6a854081697de3ee8659f4"
    }
   ]
  },
@@ -476,6 +476,51 @@
      "path": "ar/ar-roads-3.json",
      "bytes": 163780,
      "md5": "1b3c6bc66e8388223165dafeedc21912",
+     "collections": {
+      "roadsW3": 3
+     }
+    }
+   ]
+  },
+  {
+   "code": "la",
+   "name": "Louisiana",
+   "bbox": [
+    -94.17,
+    28.74,
+    -88.68,
+    33.14
+   ],
+   "files": [
+    {
+     "path": "la/la-water.json",
+     "bytes": 842483,
+     "md5": "b64f24df44e2f64b010f3cd7d0bca640",
+     "collections": {
+      "water": 102,
+      "rivers": 383
+     }
+    },
+    {
+     "path": "la/la-roads-1.json",
+     "bytes": 320750,
+     "md5": "9ca1625f8bf53e6efa4cd6ec5ecd5501",
+     "collections": {
+      "roadsW1": 2
+     }
+    },
+    {
+     "path": "la/la-roads-2.json",
+     "bytes": 271929,
+     "md5": "2f7c15be6892c95bddb718c6f7e45e90",
+     "collections": {
+      "roadsW2": 2
+     }
+    },
+    {
+     "path": "la/la-roads-3.json",
+     "bytes": 199906,
+     "md5": "f3bd89157a19fa31e0cc5f5c911a2c81",
      "collections": {
       "roadsW3": 3
      }
