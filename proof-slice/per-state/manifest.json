@@ -1,33 +1,33 @@
 {
  "version": 1,
  "generated": "2026-11-30",
- "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 34 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
+ "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 37 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
  "base": {
   "files": [
    {
     "path": "proof-slice-geo-a.json",
-    "bytes": 4532383,
-    "md5": "b449eeaf2ba46a9b38f26e15ada88539"
+    "bytes": 4927990,
+    "md5": "613feedd4e187cc7b7f14438e373640d"
    },
    {
     "path": "proof-slice-geo-a3-1.json",
-    "bytes": 2959402,
-    "md5": "b27b8e37534de18fb8b60d3595f1da5b"
+    "bytes": 3255066,
+    "md5": "4f09086dffc094b4fa308d4341590d97"
    },
    {
     "path": "proof-slice-geo-a3-2.json",
-    "bytes": 2959468,
-    "md5": "a59cbae925a2f6db6849ac2d9ed29eb4"
+    "bytes": 3254822,
+    "md5": "b4a689b258e59ff9048a278fb042b562"
    },
    {
     "path": "proof-slice-geo-c.json",
-    "bytes": 6535079,
-    "md5": "e8350073fe001f7a80af166928374984"
+    "bytes": 6700554,
+    "md5": "706e2fc857bce513a1775e9215d05775"
    },
    {
     "path": "proof-slice-geo-c2.json",
-    "bytes": 3439332,
-    "md5": "7da60cc00c6a854081697de3ee8659f4"
+    "bytes": 3468241,
+    "md5": "a03de8d20373af20075df85d3f428c80"
    }
   ]
  },
@@ -523,6 +523,51 @@
      "md5": "f3bd89157a19fa31e0cc5f5c911a2c81",
      "collections": {
       "roadsW3": 3
+     }
+    }
+   ]
+  },
+  {
+   "code": "mt",
+   "name": "Montana",
+   "bbox": [
+    -116.17,
+    44.24,
+    -103.92,
+    49.12
+   ],
+   "files": [
+    {
+     "path": "mt/mt-water.json",
+     "bytes": 574615,
+     "md5": "7ddb6d2ab61b0da7ff40333cea050541",
+     "collections": {
+      "water": 43,
+      "rivers": 1189
+     }
+    },
+    {
+     "path": "mt/mt-roads-1.json",
+     "bytes": 151079,
+     "md5": "100c5d20a33da323c526b1924d13cfb2",
+     "collections": {
+      "roadsW1": 2
+     }
+    },
+    {
+     "path": "mt/mt-roads-2.json",
+     "bytes": 84382,
+     "md5": "19caef7465ffd065c7eebe57ad0225b8",
+     "collections": {
+      "roadsW2": 2
+     }
+    },
+    {
+     "path": "mt/mt-roads-3.json",
+     "bytes": 48756,
+     "md5": "72d027ce7f04ad524627a8afb71522db",
+     "collections": {
+      "roadsW3": 2
      }
     }
    ]
