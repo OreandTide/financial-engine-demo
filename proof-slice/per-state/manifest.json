@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-11-30",
- "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 37 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
+ "generated": "2026-12-01",
+ "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 38 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
  "base": {
   "files": [
    {
@@ -21,13 +21,13 @@
    },
    {
     "path": "proof-slice-geo-c.json",
-    "bytes": 6700554,
-    "md5": "706e2fc857bce513a1775e9215d05775"
+    "bytes": 6734574,
+    "md5": "333497ac9dff9ab29da054d0e3e55254"
    },
    {
     "path": "proof-slice-geo-c2.json",
-    "bytes": 3468241,
-    "md5": "a03de8d20373af20075df85d3f428c80"
+    "bytes": 3487435,
+    "md5": "bf83d9ca823a3b00633d489fdba75b62"
    }
   ]
  },
@@ -566,6 +566,51 @@
      "path": "mt/mt-roads-3.json",
      "bytes": 48756,
      "md5": "72d027ce7f04ad524627a8afb71522db",
+     "collections": {
+      "roadsW3": 2
+     }
+    }
+   ]
+  },
+  {
+   "code": "wy",
+   "name": "Wyoming",
+   "bbox": [
+    -111.17,
+    40.87,
+    -103.93,
+    45.13
+   ],
+   "files": [
+    {
+     "path": "wy/wy-water.json",
+     "bytes": 220927,
+     "md5": "089641e0b2e47eb354c4b9d0e4126873",
+     "collections": {
+      "water": 24,
+      "rivers": 584
+     }
+    },
+    {
+     "path": "wy/wy-roads-1.json",
+     "bytes": 80587,
+     "md5": "e220c669f13598e3b4eb047644f6779d",
+     "collections": {
+      "roadsW1": 2
+     }
+    },
+    {
+     "path": "wy/wy-roads-2.json",
+     "bytes": 50779,
+     "md5": "b8e32ab975ffdf554edc02c8e5def27b",
+     "collections": {
+      "roadsW2": 2
+     }
+    },
+    {
+     "path": "wy/wy-roads-3.json",
+     "bytes": 31961,
+     "md5": "c98c74d0c2eab845dd587a5b0ca6493a",
      "collections": {
       "roadsW3": 2
      }
