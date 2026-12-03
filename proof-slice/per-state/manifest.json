@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-01",
- "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 38 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
+ "generated": "2026-12-02",
+ "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 39 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
  "base": {
   "files": [
    {
@@ -21,13 +21,13 @@
    },
    {
     "path": "proof-slice-geo-c.json",
-    "bytes": 6734574,
-    "md5": "333497ac9dff9ab29da054d0e3e55254"
+    "bytes": 6798253,
+    "md5": "05d124d897bb233978c6525271afdaf2"
    },
    {
     "path": "proof-slice-geo-c2.json",
-    "bytes": 3487435,
-    "md5": "bf83d9ca823a3b00633d489fdba75b62"
+    "bytes": 3545078,
+    "md5": "d103c4ed6521381ae16d74f71e6a7704"
    }
   ]
  },
@@ -611,6 +611,51 @@
      "path": "wy/wy-roads-3.json",
      "bytes": 31961,
      "md5": "c98c74d0c2eab845dd587a5b0ca6493a",
+     "collections": {
+      "roadsW3": 2
+     }
+    }
+   ]
+  },
+  {
+   "code": "co",
+   "name": "Colorado",
+   "bbox": [
+    -109.17,
+    36.87,
+    -101.92,
+    41.13
+   ],
+   "files": [
+    {
+     "path": "co/co-water.json",
+     "bytes": 189446,
+     "md5": "2cdd5b426c8e1a30177f60b614ed00c3",
+     "collections": {
+      "water": 11,
+      "rivers": 858
+     }
+    },
+    {
+     "path": "co/co-roads-1.json",
+     "bytes": 421138,
+     "md5": "7c5d000cd53b68e78fb5b8a7a5a441cb",
+     "collections": {
+      "roadsW1": 2
+     }
+    },
+    {
+     "path": "co/co-roads-2.json",
+     "bytes": 550811,
+     "md5": "f5d184f2a9a662fe12d0a3234af15464",
+     "collections": {
+      "roadsW2": 2
+     }
+    },
+    {
+     "path": "co/co-roads-3.json",
+     "bytes": 154071,
+     "md5": "7116c13648356028c9f82959e7248176",
      "collections": {
       "roadsW3": 2
      }
