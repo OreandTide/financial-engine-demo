@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-02",
- "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 39 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
+ "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 40 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
  "base": {
   "files": [
    {
@@ -21,13 +21,13 @@
    },
    {
     "path": "proof-slice-geo-c.json",
-    "bytes": 6798253,
-    "md5": "05d124d897bb233978c6525271afdaf2"
+    "bytes": 6847022,
+    "md5": "578f207258298211d486af71908f6c44"
    },
    {
     "path": "proof-slice-geo-c2.json",
-    "bytes": 3545078,
-    "md5": "d103c4ed6521381ae16d74f71e6a7704"
+    "bytes": 3587182,
+    "md5": "91c907e09b1e0c8c54024a6da03ce806"
    }
   ]
  },
@@ -658,6 +658,51 @@
      "md5": "7116c13648356028c9f82959e7248176",
      "collections": {
       "roadsW3": 2
+     }
+    }
+   ]
+  },
+  {
+   "code": "ut",
+   "name": "Utah",
+   "bbox": [
+    -114.17,
+    36.87,
+    -108.93,
+    42.12
+   ],
+   "files": [
+    {
+     "path": "ut/ut-water.json",
+     "bytes": 338907,
+     "md5": "76e307feaabb05d31f07adeef228b993",
+     "collections": {
+      "water": 25,
+      "rivers": 600
+     }
+    },
+    {
+     "path": "ut/ut-roads-1.json",
+     "bytes": 124044,
+     "md5": "57fd55677019c765dab5ccf2b92a8842",
+     "collections": {
+      "roadsW1": 2
+     }
+    },
+    {
+     "path": "ut/ut-roads-2.json",
+     "bytes": 202864,
+     "md5": "6053a56b2ec051effde0c231abdf793f",
+     "collections": {
+      "roadsW2": 1
+     }
+    },
+    {
+     "path": "ut/ut-roads-3.json",
+     "bytes": 80365,
+     "md5": "2eaefe23c9d24dd42336dcdc57d9b551",
+     "collections": {
+      "roadsW3": 1
      }
     }
    ]
