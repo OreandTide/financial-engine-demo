@@ -1,33 +1,33 @@
 {
  "version": 1,
- "generated": "2026-12-02",
- "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 40 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
+ "generated": "2026-12-03",
+ "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 41 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
  "base": {
   "files": [
    {
     "path": "proof-slice-geo-a.json",
-    "bytes": 4927990,
-    "md5": "613feedd4e187cc7b7f14438e373640d"
+    "bytes": 5285449,
+    "md5": "9beed00b5efaaff02195063428a95d5e"
    },
    {
     "path": "proof-slice-geo-a3-1.json",
-    "bytes": 3255066,
-    "md5": "4f09086dffc094b4fa308d4341590d97"
+    "bytes": 3521408,
+    "md5": "0a385a94df027fade59c0cd510cb19ab"
    },
    {
     "path": "proof-slice-geo-a3-2.json",
-    "bytes": 3254822,
-    "md5": "b4a689b258e59ff9048a278fb042b562"
+    "bytes": 3521164,
+    "md5": "e587ae8199eab68ac5707c07c573c496"
    },
    {
     "path": "proof-slice-geo-c.json",
-    "bytes": 6847022,
-    "md5": "578f207258298211d486af71908f6c44"
+    "bytes": 7028614,
+    "md5": "5846f8c5aaf4c166e900b92993b8071a"
    },
    {
     "path": "proof-slice-geo-c2.json",
-    "bytes": 3587182,
-    "md5": "91c907e09b1e0c8c54024a6da03ce806"
+    "bytes": 3614900,
+    "md5": "1692ddbc9ae7751a71aa7ea26097b3ce"
    }
   ]
  },
@@ -701,6 +701,51 @@
      "path": "ut/ut-roads-3.json",
      "bytes": 80365,
      "md5": "2eaefe23c9d24dd42336dcdc57d9b551",
+     "collections": {
+      "roadsW3": 1
+     }
+    }
+   ]
+  },
+  {
+   "code": "id",
+   "name": "Idaho",
+   "bbox": [
+    -117.36,
+    41.87,
+    -110.92,
+    49.12
+   ],
+   "files": [
+    {
+     "path": "id/id-water.json",
+     "bytes": 520614,
+     "md5": "1f3b2dae8ca22e17e9c7da77b988e589",
+     "collections": {
+      "water": 56,
+      "rivers": 1267
+     }
+    },
+    {
+     "path": "id/id-roads-1.json",
+     "bytes": 205877,
+     "md5": "20e54b192b524485e4f4c9741bee2592",
+     "collections": {
+      "roadsW1": 2
+     }
+    },
+    {
+     "path": "id/id-roads-2.json",
+     "bytes": 136566,
+     "md5": "b8bb159771fd364ecca8a7142a3ba3df",
+     "collections": {
+      "roadsW2": 2
+     }
+    },
+    {
+     "path": "id/id-roads-3.json",
+     "bytes": 78547,
+     "md5": "c418ef321be3a8bd7ade4a3b3a027bb4",
      "collections": {
       "roadsW3": 1
      }
