@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-03",
- "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 41 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
+ "note": "Per-state packaging v1 (Joshua's ruling, Nov 25, 2026). National shards for the 42 live states are untouched. A state package carries the state's water, rivers and roads, sliced verbatim from the gated packaged shards by representative point in the state's pipeline bbox; the shared regional land ring + boundaries stay in the base package and change only when the region box changes. Places ride the basemap bins. Production refinement: attribute by state-boundary polygon instead of bbox.",
  "base": {
   "files": [
    {
@@ -21,13 +21,13 @@
    },
    {
     "path": "proof-slice-geo-c.json",
-    "bytes": 7028614,
-    "md5": "5846f8c5aaf4c166e900b92993b8071a"
+    "bytes": 7076244,
+    "md5": "f5fa7a514cf6657acd07342ae5edbdeb"
    },
    {
     "path": "proof-slice-geo-c2.json",
-    "bytes": 3614900,
-    "md5": "1692ddbc9ae7751a71aa7ea26097b3ce"
+    "bytes": 3642089,
+    "md5": "81f65ca16a36988947c6c6c20f0c8e1d"
    }
   ]
  },
@@ -746,6 +746,51 @@
      "path": "id/id-roads-3.json",
      "bytes": 78547,
      "md5": "c418ef321be3a8bd7ade4a3b3a027bb4",
+     "collections": {
+      "roadsW3": 1
+     }
+    }
+   ]
+  },
+  {
+   "code": "nv",
+   "name": "Nevada",
+   "bbox": [
+    -120.13,
+    34.88,
+    -113.92,
+    42.12
+   ],
+   "files": [
+    {
+     "path": "nv/nv-water.json",
+     "bytes": 150648,
+     "md5": "1b6e4386b8ca088baad9d1efe50762af",
+     "collections": {
+      "water": 21,
+      "rivers": 435
+     }
+    },
+    {
+     "path": "nv/nv-roads-1.json",
+     "bytes": 136877,
+     "md5": "53070ee74fd4a371eae0ea00eda20585",
+     "collections": {
+      "roadsW1": 2
+     }
+    },
+    {
+     "path": "nv/nv-roads-2.json",
+     "bytes": 293924,
+     "md5": "bd203615d05265c50ada1b0ae23c3c4b",
+     "collections": {
+      "roadsW2": 1
+     }
+    },
+    {
+     "path": "nv/nv-roads-3.json",
+     "bytes": 87145,
+     "md5": "9e2df14217099979e07d8c77f2563f72",
      "collections": {
       "roadsW3": 1
      }
